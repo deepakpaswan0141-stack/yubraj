@@ -1,0 +1,164 @@
+Nisha Caybar, [21-02-2026 03:21 AM]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Yuvraj Tools & Machinery Rental</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f2f4f8;
+}
+.header{
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+    color:white;
+    padding:20px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+.container{
+    padding:15px;
+}
+.card{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.machine-name{
+    font-size:18px;
+    font-weight:bold;
+}
+.price{
+    color:#388e3c;
+    font-size:16px;
+    margin:5px 0;
+}
+input{
+    width:100%;
+    padding:8px;
+    margin:6px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+button{
+    width:100%;
+    padding:10px;
+    background:#25D366;
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    background:#1ebe5d;
+}
+</style>
+
+<script>
+function sendWhatsApp(machine, price){
+    var name = document.getElementById(machine+"_name").value;
+    var mobile = document.getElementById(machine+"_mobile").value;
+
+    if(name=="" || mobile==""){
+        alert("Naam aur Mobile number bharo");
+        return;
+    }
+
+    var message = 
+    "📌 *Machine Booking Request* \n\n" +
+    "🔧 Machine: " + machine + "\n" +
+    "💰 Price: ₹" + price + " / day\n" +
+    "👤 Name: " + name + "\n" +
+    "📞 Mobile: " + mobile;
+
+    var url = "https://wa.me/917301541710?text=" + encodeURIComponent(message);
+    window.open(url,"_blank");
+}
+</script>
+</head>
+
+<body>
+
+<div class="header">
+Yuvraj Tools & Machinery Rental
+</div>
+
+<div class="container">
+
+<!-- Machine Template -->
+<div class="card">
+<div class="machine-name">Hammering Machine</div>
+<div class="price">₹350 / day</div>
+<input id="Hammering Machine_name" placeholder="Customer Name">
+<input id="Hammering Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Hammering Machine','350')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Grinder Machine</div>
+<div class="price">₹250 / day</div>
+<input id="Grinder Machine_name" placeholder="Customer Name">
+<input id="Grinder Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Grinder Machine','250')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Drill Machine</div>
+<div class="price">₹150 / day</div>
+<input id="Drill Machine_name" placeholder="Customer Name">
+<input id="Drill Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Drill Machine','150')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Steel Cutter Machine</div>
+<div class="price">₹500 / day</div>
+<input id="Steel Cutter Machine_name" placeholder="Customer Name">
+<input id="Steel Cutter Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Steel Cutter Machine','500')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Bar Bending Machine</div>
+<div class="price">₹1000 / day</div>
+<input id="Bar Bending Machine_name" placeholder="Customer Name">
+<input id="Bar Bending Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Bar Bending Machine','1000')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Concrete Mixer Machine</div>
+<div class="price">₹1000 / day</div>
+<input id="Concrete Mixer Machine_name" placeholder="Customer Name">
+<input id="Concrete Mixer Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Concrete Mixer Machine','1000')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+
+Nisha Caybar, [21-02-2026 03:21 AM]
+<div class="machine-name">Core Cutter Machine</div>
+<div class="price">₹1000 / day</div>
+<input id="Core Cutter Machine_name" placeholder="Customer Name">
+<input id="Core Cutter Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Core Cutter Machine','1000')">Book on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="machine-name">Vibrator Machine</div>
+<div class="price">₹250 / day</div>
+<input id="Vibrator Machine_name" placeholder="Customer Name">
+<input id="Vibrator Machine_mobile" placeholder="Mobile Number">
+<button onclick="sendWhatsApp('Vibrator Machine','250')">Book on WhatsApp</button>
+</div>
+
+</div>
+</body>
+</html>
